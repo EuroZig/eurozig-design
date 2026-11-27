@@ -1,0 +1,234 @@
+{
+  "name": "EuroZig",
+  "legalName": "EuroZig e.V.",
+  "tagline": "Hello Europe!",
+  "mission": "EuroZig is a community of Zig enthusiasts. Our mission is to grow and support the European Zig community.",
+  "description": "EuroZig design system, derived from eurozig.eu (state 2026-11). Source of truth: DESIGN.md (repository root).",
+  "sourceUrl": "https://eurozig.eu/",
+  "seed": {
+    "fontSize": 17,
+    "borderRadius": 9999,
+    "controlHeight": 40,
+    "spacingUnit": 5,
+    "motionUnit": 0.1,
+    "motion": true
+  },
+  "logo": {
+    "primary": "logos/eurozig-block.svg",
+    "mark": "logos/eurozig-mark.svg",
+    "alternates": [
+      "logos/eurozig-lockup-blue.svg",
+      "logos/eurozig-lockup-white.svg",
+      "logos/eurozig-lockup-mono-white.svg",
+      "logos/eurozig-mark-white.svg",
+      "logos/eurozig-wordmark-blue.svg"
+    ],
+    "favicon": "logos/favicon/favicon.svg",
+    "license": "Mark and lockups: CC BY-SA 4.0 (contain the Zig logo © the Zig project)",
+    "notes": "Mark: EU emblem geometry (12 stars, ring radius S/3, star radius S/18) in Zig Orange on EU Blue, Zig logomark centered at 0.33 S. Block = website header logo (180 x 89). Allowed color combinations: see DESIGN.md > Logo."
+  },
+  "colors": [
+    {
+      "role": "base",
+      "hex": "#003399",
+      "name": "EU Blue",
+      "usage": "Logo block, links, primary actions, focus. Pantone Reflex Blue C"
+    },
+    {
+      "role": "accent",
+      "hex": "#F7A41D",
+      "name": "Zig Orange",
+      "usage": "Mark stars and Z, illustrations, one highlight per view. Never text on light, never white text on it"
+    },
+    {
+      "role": "text",
+      "hex": "#1F1F1F",
+      "name": "Ink",
+      "usage": "Text, dotted rules, footer rule"
+    },
+    {
+      "role": "surface",
+      "hex": "#FFFFFF",
+      "name": "Paper",
+      "usage": "Page column"
+    },
+    {
+      "role": "surface-alt",
+      "hex": "#F0F0F0",
+      "name": "Newsprint",
+      "usage": "Desk around the column, alternating section bands, inputs"
+    },
+    {
+      "role": "interactive-dark",
+      "hex": "#3366E0",
+      "name": "Blue 500",
+      "usage": "Derived. Primary fill in dark mode (white text 5.10:1)"
+    },
+    {
+      "role": "illustration",
+      "hex": "#1F61CF",
+      "name": "Ziggo Blue",
+      "usage": "Mascot body. Illustration only"
+    },
+    {
+      "role": "illustration",
+      "hex": "#D8AA41",
+      "name": "Ziggo Gold",
+      "usage": "Mascot spots and props. Illustration only"
+    },
+    {
+      "role": "illustration",
+      "hex": "#162B53",
+      "name": "Ziggo Navy",
+      "usage": "Mascot line work. Illustration only"
+    }
+  ],
+  "tokens": "system/tokens.json",
+  "typography": {
+    "display": {
+      "family": "Roboto Slab",
+      "fallbacks": [
+        "Rockwell",
+        "Georgia",
+        "ui-serif",
+        "serif"
+      ],
+      "files": "fonts/fonts.css",
+      "license": "Apache License 2.0",
+      "weights": [
+        300,
+        400,
+        600
+      ],
+      "case": "as written (title case for headlines)"
+    },
+    "body": {
+      "family": "Inter",
+      "fallbacks": [
+        "Helvetica Neue",
+        "Arial",
+        "ui-sans-serif",
+        "system-ui",
+        "sans-serif"
+      ],
+      "files": "fonts/fonts.css",
+      "license": "SIL OFL 1.1",
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "case": "lowercase for section heads and navigation"
+    },
+    "mono": {
+      "family": "Roboto Mono",
+      "fallbacks": [
+        "ui-monospace",
+        "SFMono-Regular",
+        "Menlo",
+        "Consolas",
+        "monospace"
+      ],
+      "files": "fonts/fonts.css",
+      "license": "SIL OFL 1.1",
+      "weights": [
+        400
+      ]
+    },
+    "scripts": [
+      "latin",
+      "latin-ext",
+      "greek",
+      "cyrillic"
+    ]
+  },
+  "voice": {
+    "adjectives": [
+      "friendly",
+      "curious",
+      "open",
+      "European",
+      "practical"
+    ],
+    "tone": "A community newsletter written by members: warm, a little playful, always concrete about dates, places, times and how to take part. English for non-native speakers; German for legal pages.",
+    "messagingPillars": [
+      "Hello Europe!",
+      "Grow and support the European Zig community",
+      "Hosting conferences, workshops and Zig Days",
+      "Supporting the Zig ecosystem through grants",
+      "Become a member of EuroZig e.V."
+    ],
+    "vocabulary": {
+      "use": [
+        "Zig community",
+        "members",
+        "Zig Days",
+        "workshops",
+        "Zigtoberfest",
+        "meetup",
+        "open source",
+        "grants",
+        "get in touch",
+        "become a member"
+      ],
+      "avoid": [
+        "implying affiliation with the ZSF or the European Union",
+        "corporate pathos",
+        "marketing superlatives",
+        "gendered address"
+      ]
+    }
+  },
+  "imagery": {
+    "style": "Newspaper layout: paper column on newsprint, dotted rules, slab headlines. Flat cartoon mascot (blue gecko with gold spots, navy line work) and candid event photos.",
+    "subjects": [
+      "Zig meetups and conferences in Europe",
+      "talks and workshops",
+      "the mascot acting out the topic",
+      "venues and people working together"
+    ],
+    "treatment": "Images unrounded, full teaser width; mascot on paper only. No gradients, no shadows.",
+    "avoid": [
+      "stock photos",
+      "generic coding imagery",
+      "AI-generated people",
+      "EU institutional imagery",
+      "recolored or restyled mascot"
+    ],
+    "samples": [
+      {
+        "file": "imagery/mascot-eu-stars.webp",
+        "kind": "mascot",
+        "caption": "Mascot in a ring of stars (website lead image)"
+      },
+      {
+        "file": "imagery/mascot-gardening.webp",
+        "kind": "mascot",
+        "caption": "Mascot watering a plant: supporting the ecosystem"
+      },
+      {
+        "file": "imagery/banner-join-us.webp",
+        "kind": "banner",
+        "caption": "Legacy banner (off-palette blue), to be replaced"
+      },
+      {
+        "file": "imagery/photo-zigtoberfest-talk.webp",
+        "kind": "photo",
+        "caption": "Reference for event photography"
+      }
+    ]
+  },
+  "layout": {
+    "column": "1020px paper column centered on the newsprint gutter",
+    "radius": "0 for blocks, images and teasers; full (pill) for buttons, inputs and badges; 6px for Tools surfaces",
+    "rules": "2px dotted rules (0.8px dots every 6px) between header, sections and side-by-side teasers; 2px solid rule above the footer",
+    "spacing": "5px base grid, 15px column padding",
+    "breakpoints": {
+      "mobile": 768,
+      "wide": 1360
+    },
+    "postureRules": [
+      "See DESIGN.md > Layout and Shape, spacing, rules, motion."
+    ]
+  }
+}

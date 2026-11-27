@@ -1,0 +1,182 @@
+{
+  "format": "brand-fonts/1",
+  "license": "Inter and Roboto Mono: SIL Open Font License 1.1; Roboto Slab: Apache License 2.0 (see the license file in each folder)",
+  "files": [
+    {
+      "family": "Inter",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "latin",
+      "file": "inter/inter-latin-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/inter (v5.3.0)",
+      "license": "inter/OFL.txt (SIL OFL 1.1)",
+      "bytes": 48256
+    },
+    {
+      "family": "Inter",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "latin-ext",
+      "file": "inter/inter-latin-ext-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/inter (v5.3.0)",
+      "license": "inter/OFL.txt (SIL OFL 1.1)",
+      "bytes": 85068
+    },
+    {
+      "family": "Inter",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "greek",
+      "file": "inter/inter-greek-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/inter (v5.3.0)",
+      "license": "inter/OFL.txt (SIL OFL 1.1)",
+      "bytes": 18996
+    },
+    {
+      "family": "Inter",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "cyrillic",
+      "file": "inter/inter-cyrillic-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/inter (v5.3.0)",
+      "license": "inter/OFL.txt (SIL OFL 1.1)",
+      "bytes": 18748
+    },
+    {
+      "family": "Inter",
+      "weight": "100 900",
+      "style": "italic",
+      "subset": "latin",
+      "file": "inter/inter-latin-wght-italic.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/inter (v5.3.0)",
+      "license": "inter/OFL.txt (SIL OFL 1.1)",
+      "bytes": 51832
+    },
+    {
+      "family": "Inter",
+      "weight": "100 900",
+      "style": "italic",
+      "subset": "latin-ext",
+      "file": "inter/inter-latin-ext-wght-italic.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/inter (v5.3.0)",
+      "license": "inter/OFL.txt (SIL OFL 1.1)",
+      "bytes": 91900
+    },
+    {
+      "family": "Inter",
+      "weight": "100 900",
+      "style": "italic",
+      "subset": "greek",
+      "file": "inter/inter-greek-wght-italic.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/inter (v5.3.0)",
+      "license": "inter/OFL.txt (SIL OFL 1.1)",
+      "bytes": 20484
+    },
+    {
+      "family": "Inter",
+      "weight": "100 900",
+      "style": "italic",
+      "subset": "cyrillic",
+      "file": "inter/inter-cyrillic-wght-italic.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/inter (v5.3.0)",
+      "license": "inter/OFL.txt (SIL OFL 1.1)",
+      "bytes": 19980
+    },
+    {
+      "family": "Roboto Slab",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "latin",
+      "file": "roboto-slab/roboto-slab-latin-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/roboto-slab (v5.3.0)",
+      "license": "roboto-slab/LICENSE.txt (Apache License 2.0)",
+      "bytes": 34236
+    },
+    {
+      "family": "Roboto Slab",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "latin-ext",
+      "file": "roboto-slab/roboto-slab-latin-ext-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/roboto-slab (v5.3.0)",
+      "license": "roboto-slab/LICENSE.txt (Apache License 2.0)",
+      "bytes": 21188
+    },
+    {
+      "family": "Roboto Slab",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "greek",
+      "file": "roboto-slab/roboto-slab-greek-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/roboto-slab (v5.3.0)",
+      "license": "roboto-slab/LICENSE.txt (Apache License 2.0)",
+      "bytes": 14856
+    },
+    {
+      "family": "Roboto Slab",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "cyrillic",
+      "file": "roboto-slab/roboto-slab-cyrillic-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/roboto-slab (v5.3.0)",
+      "license": "roboto-slab/LICENSE.txt (Apache License 2.0)",
+      "bytes": 21420
+    },
+    {
+      "family": "Roboto Mono",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "latin",
+      "file": "roboto-mono/roboto-mono-latin-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/roboto-mono (v5.3.0)",
+      "license": "roboto-mono/OFL.txt (SIL OFL 1.1)",
+      "bytes": 32796
+    },
+    {
+      "family": "Roboto Mono",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "latin-ext",
+      "file": "roboto-mono/roboto-mono-latin-ext-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/roboto-mono (v5.3.0)",
+      "license": "roboto-mono/OFL.txt (SIL OFL 1.1)",
+      "bytes": 22916
+    },
+    {
+      "family": "Roboto Mono",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "greek",
+      "file": "roboto-mono/roboto-mono-greek-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/roboto-mono (v5.3.0)",
+      "license": "roboto-mono/OFL.txt (SIL OFL 1.1)",
+      "bytes": 14044
+    },
+    {
+      "family": "Roboto Mono",
+      "weight": "100 900",
+      "style": "normal",
+      "subset": "cyrillic",
+      "file": "roboto-mono/roboto-mono-cyrillic-wght-normal.woff2",
+      "format": "woff2",
+      "sourceUrl": "https://www.npmjs.com/package/@fontsource-variable/roboto-mono (v5.3.0)",
+      "license": "roboto-mono/OFL.txt (SIL OFL 1.1)",
+      "bytes": 18592
+    }
+  ]
+}
